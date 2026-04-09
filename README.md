@@ -1,6 +1,6 @@
 # 🧠 Text-to-SQL Agent (IDE-Integrated Data Assistant)
 
-An AI-powered agent that converts **natural language into complex SQL queries** — designed with a future vision of integration into modern **agentic IDEs like Cursor and Windsurf**.
+An AI-powered agent that converts **natural language into complex SQL queries and returing response in Natural Language** — designed with a future vision of integration into modern **agentic IDEs like Cursor and Windsurf**.
 
 ---
 
@@ -124,4 +124,4 @@ Contributions are welcome!
 ## 👨‍💻 Author
 
 Gopal Vashishth  
-AI Analyst | Aspiring Data Engineer  
+AI Analyst | Agentic AI  
